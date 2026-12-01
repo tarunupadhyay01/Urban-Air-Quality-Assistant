@@ -9,7 +9,7 @@ app.config["MAX_CONTENT_LENGTH"] = 16 * 1024  # Keep API requests small.
 
 HTTP = requests.Session()
 HTTP.headers.update({"User-Agent": "UrbanAirQualityAssistant/1.0"})
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite")
 
 def clean_city(value):
     """Accept a simple city name; reject blank or suspiciously long input."""
